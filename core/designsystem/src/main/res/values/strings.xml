@@ -1,0 +1,13 @@
+<resources>
+    <string name="favorite">Favorite</string>
+    <string name="remove_favorite">Remove favorite</string>
+    <string name="image_error">Image unavailable</string>
+    <string name="unknown_character_name">Unknown character</string>
+    <string name="unknown_character_field">Unknown</string>
+    <string name="character_summary">%1$s · %2$s</string>
+    <string name="no_internet_title">No internet connection</string>
+    <string name="no_internet_message">Your internet connection is turned off or unavailable. Check your connection and try again.</string>
+    <string name="no_internet_favorites_message">An active internet connection is required to access or update favorites.</string>
+    <string name="no_internet_retry">Try again</string>
+    <string name="no_internet_settings">Connection settings</string>
+</resources>

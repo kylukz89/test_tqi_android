@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Rick &amp; Morty Explorer</string>
+    <string name="characters_title">Characters</string>
+    <string name="search_characters">Search characters</string>
+    <string name="character_details">Character details</string>
+    <string name="retry">Retry</string>
+    <string name="no_characters">No characters found</string>
+    <string name="load_error">We could not load the characters.</string>
+    <string name="rate_limit_error">Too many requests. Please wait a moment and try again.</string>
+    <string name="pagination_error">Could not load the next page.</string>
+    <string name="status">Status</string>
+    <string name="species">Species</string>
+    <string name="gender">Gender</string>
+    <string name="origin">Origin</string>
+    <string name="location">Last known location</string>
+    <string name="loading">Loading</string>
+    <string name="characters_tab">Characters</string>
+    <string name="favorites_tab">Favorites</string>
+    <string name="back">Back</string>
+    <string name="brand_rick">RICK</string>
+    <string name="brand_morty">&amp; MORTY</string>
+</resources>

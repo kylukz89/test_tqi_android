@@ -1,0 +1,4 @@
+<resources>
+    <string name="favorites_title">Favorites</string>
+    <string name="no_favorites">Your favorite list is empty</string>
+</resources>
